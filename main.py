@@ -90,11 +90,65 @@
 # for mahsulot in bor_mahsulotlar:
 #     print(mahsulot)
 
-users = ["alisher1983", "aziza", "yasina", "umar"]
+# users = ["alisher1983", "aziza", "yasina", "umar"]
 
-login = input("Yangi login tanlang:")
+# login = input("Yangi login tanlang:")
 
-if login in users:
-    print("Login band, yangi login tanalng!")
-else:
-    print("Xush kelibsiz!")
+# if login in users:
+#     print("Login band, yangi login tanalng!")
+# else:
+#     print("Xush kelibsiz!")
+
+
+# fruits_color = {
+#     "olma": "qizil",
+#     "banan": "sariq",
+#     "shaftoli": "sariq",
+#     "o'rik": "sariq",
+#     "tarvuz": "qizil",
+# }
+
+# for fruit, color in sorted(fruits_color.items()):
+#     print(f"{fruit.title()}ning rangi {color}.")
+
+# countries = {
+#     "uzbekistan": "toshkent",
+#     "qozog'iston": "astana",
+#     "rossiya": "moskva",
+#     "aqsh": "vashington",
+#     "qirg'iziston": "bishkek",
+#     "tojikiston": "dushanbe",
+#     "turkmaniston": "ashxobod",
+#     "turkiya": "anqara",
+#     "xitoy": "pekin",
+#     "yaponiya": "tokio",
+#     "germaniya": "berlin",
+#     "fransiya": "parij",
+# }
+# print("Dunyo davlatlari ro'yxati:")
+# for country in sorted(countries):
+#     print(country.title().upper())
+
+# print("\nDavlatlar poytaxtlari ro'yxati:")
+# for citiy in sorted(countries.values()):
+#     print(citiy.title())
+
+menyu = {
+    "osh": 35000,
+    "lag'mon": 30000,
+    "manti": 28000,
+    "somsa": 8000,
+    "shashlik": 18000,
+    "sho'rva": 32000,
+    "norin": 30000,
+    "chuchvara": 26000,
+    "mastava": 25000,
+    "dimlama": 34000,
+}
+
+mijoz = ["osh", "chuchvara shorva", "mastava"]
+for taom in mijoz:
+    if taom in menyu:
+        print(f"{taom.title()} {menyu[taom]} so'm")
+    else:
+        print(f"Kechirasiz, bizda {taom} yo'q")
