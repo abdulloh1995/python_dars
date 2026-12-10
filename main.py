@@ -133,22 +133,92 @@
 # for citiy in sorted(countries.values()):
 #     print(citiy.title())
 
-menyu = {
-    "osh": 35000,
-    "lag'mon": 30000,
-    "manti": 28000,
-    "somsa": 8000,
-    "shashlik": 18000,
-    "sho'rva": 32000,
-    "norin": 30000,
-    "chuchvara": 26000,
-    "mastava": 25000,
-    "dimlama": 34000,
+# menyu = {
+#     "osh": 35000,
+#     "lag'mon": 30000,
+#     "manti": 28000,
+#     "somsa": 8000,
+#     "shashlik": 18000,
+#     "sho'rva": 32000,
+#     "norin": 30000,
+#     "chuchvara": 26000,
+#     "mastava": 25000,
+#     "dimlama": 34000,
+# }
+
+# mijoz = ["osh", "chuchvara shorva", "mastava"]
+# for taom in mijoz:
+#     if taom in menyu:
+#         print(f"{taom.title()} {menyu[taom]} so'm")
+#     else:
+#         print(f"Kechirasiz, bizda {taom} yo'q")
+
+
+# mashina1 = {"model": "Nexia", "rangi": "oq"}
+# mashina2 = {"model": "Cobalt", "rangi": "qora"}
+# mashina3 = {"model": "Malibu", "rangi": "oq"}
+
+
+# cars = [mashina1, mashina2, mashina3]
+
+# print(cars[0]["model"])
+
+
+imom_buxoriy = {
+    "ismi": "Imom Buxoriy",
+    "tugilgan_yili": 810,
+    "vafot_etgan_yili": 870,
+    "tugilgan_joyi": "Buxoro",
+    "mashhur_asari": [
+        "Sahih al-Buxoriy",
+        "Al-Adab al-Mufrad",
+        "At-Tarix al-Kabir",
+    ],
 }
 
-mijoz = ["osh", "chuchvara shorva", "mastava"]
-for taom in mijoz:
-    if taom in menyu:
-        print(f"{taom.title()} {menyu[taom]} so'm")
-    else:
-        print(f"Kechirasiz, bizda {taom} yo'q")
+imom_muslim = {
+    "ismi": "Imom Muslim",
+    "tugilgan_yili": 821,
+    "vafot_etgan_yili": 875,
+    "tugilgan_joyi": "Nishopur",
+    "mashhur_asari": [
+        "Sahih Muslim",
+        "Al-Kuna va-l-Asmo",
+        "At-Tamyiz",
+    ],
+}
+
+imom_termiziy = {
+    "ismi": "Imom Termiziy",
+    "tugilgan_yili": 824,
+    "vafot_etgan_yili": 892,
+    "tugilgan_joyi": "Termiz",
+    "mashhur_asari": [
+        "Sunan at-Termiziy",
+        "Ash-Shamoil an-Nabaviyya",
+        "Al-Ilal al-Kabir",
+    ],
+}
+
+imom_abu_dovud = {
+    "ismi": "Imom Abu Dovud",
+    "tugilgan_yili": 817,
+    "vafot_etgan_yili": 889,
+    "tugilgan_joyi": "Sijiston",
+    "mashhur_asari": [
+        "Sunan Abu Dovud",
+        "Al-Marasil",
+        "Kitob az-Zuhd",
+    ],
+}
+
+
+muhddislar = [imom_buxoriy, imom_muslim, imom_termiziy, imom_abu_dovud]
+
+for muhddis in muhddislar:
+    asarlar = muhddis["mashhur_asari"]
+    print(
+        f"\n{muhddis['ismi']} {muhddis['tugilgan_yili']}-yilda {muhddis['tugilgan_joyi']}da tavallud topgan va {muhddis['vafot_etgan_yili']}-yilda vafot etgan."
+    )
+    for asar in muhddis["mashhur_asari"]:
+        print(asar)
